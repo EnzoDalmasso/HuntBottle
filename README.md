@@ -1,5 +1,7 @@
 # HuntBottle
 
+**English** · [Español](#español)
+
 A classic 2D shooting gallery arcade game developed in **C++** using the **SFML** library. This project was created as a final practical assignment for university during the early stages of my video game development studies.
 
 The objective of the game is to destroy as many bottles as possible within a 60-second time limit while avoiding penalty targets that drain your lives.
@@ -48,3 +50,13 @@ To run and compile this project locally, you need to configure **SFML** within y
 ### 1. Clone the repository
 ```bash
 git clone [https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git)
+
+---
+
+## Español
+
+Juego arcade 2D de tiro al blanco hecho en **C++** con la biblioteca **SFML**, como trabajo práctico final de la facultad en los primeros años de mi formación en desarrollo de videojuegos.
+
+El objetivo es romper la mayor cantidad de botellas posible en 60 segundos, evitando los blancos que restan vidas. Las botellas salen desde distintos puntos y siguen una trayectoria parabólica con velocidad y gravedad simuladas, y cada tipo tiene su tamaño, velocidad y puntaje.
+
+**Tecnologías:** C++, SFML.
